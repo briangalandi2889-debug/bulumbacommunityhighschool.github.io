@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bulumba Community High School — learning, character and community transformation in Bulumba, Kaliro District, Uganda.">
+<title>Bulumba Community High School | Excellence Matters</title>
+<style>
+:root{--navy:#101b75;--blue:#1746b8;--red:#e51b23;--ink:#172033;--muted:#657086;--pale:#f4f7ff;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 14px #101b7515}
+.topbar{background:var(--navy);color:#fff;text-align:center;padding:7px 16px;font-size:.9rem}
+.navwrap{max-width:1180px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy);font-weight:800}
+.brand img{width:62px;height:62px;object-fit:contain}.brand span{line-height:1.15}.brand small{display:block;color:var(--red);font-size:.72rem;letter-spacing:1.5px;margin-top:5px}
+nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-size:.92rem;font-weight:700}nav a:hover{color:var(--red)}
+.menu{display:none;border:0;background:var(--navy);color:white;padding:9px 12px;border-radius:6px;font-size:1rem}
+.hero{min-height:520px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,#07104fe8,#07104f88),url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-inner{max-width:1180px;width:100%;margin:auto;padding:75px 24px}.eyebrow{color:#ffd9d9;text-transform:uppercase;letter-spacing:2px;font-weight:800}
+h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;margin:12px 0 18px;max-width:780px}.hero p{font-size:1.15rem;max-width:650px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;border:0;border-radius:6px;padding:13px 21px;font-weight:800;margin:8px 8px 0 0;cursor:pointer}.btn.secondary{background:#fff;color:var(--navy)}
+section{padding:72px 22px}.container{max-width:1120px;margin:auto}.section-tag{color:var(--red);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:.82rem}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);color:var(--navy);line-height:1.15;margin:8px 0 18px}.intro{max-width:760px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 8px 26px #14214a12;border:1px solid #e9edf7}.card img{width:100%;height:205px;object-fit:cover;display:block}.card-body{padding:20px}.card h3{color:var(--navy);margin:0 0 8px}.soft{background:var(--pale)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.about-img{width:100%;height:360px;object-fit:cover;border-radius:14px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.value{background:#fff;border-left:4px solid var(--red);padding:15px;border-radius:7px;font-weight:700;color:var(--navy)}
+.activity{padding:22px;background:#fff;border-radius:12px;border-top:4px solid var(--blue);box-shadow:0 5px 20px #14214a0d}.activity .icon{font-size:2rem}
+.gallery-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:22px 0}.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gallery-grid img{width:100%;height:220px;object-fit:cover;border-radius:10px;background:#e8ecf6}.hint{font-size:.9rem;color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact-box{background:#fff;padding:25px;border-radius:12px;box-shadow:0 5px 22px #14214a10}.contact-box input,.contact-box textarea{width:100%;padding:12px;margin:7px 0 14px;border:1px solid #d8deeb;border-radius:6px;font:inherit}.contact-box textarea{min-height:120px}
+footer{background:#09124f;color:#fff;padding:30px 22px;text-align:center}footer strong{color:#fff}footer small{display:block;color:#cbd2f1;margin-top:8px}
+.notice{font-size:.86rem;color:var(--muted)}
+@media(max-width:800px){.menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:18px 24px;box-shadow:0 10px 15px #0001;flex-direction:column;align-items:flex-start}nav.open{display:flex}.grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}.values{grid-template-columns:1fr}}
+@media(max-width:520px){.brand img{width:48px;height:48px}.brand{font-size:.9rem}.grid,.gallery-grid{grid-template-columns:1fr}.hero{min-height:490px}.hero-inner{padding:55px 22px}section{padding:55px 18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="topbar">GALANDI BRIAN | BAIT.26W.U.A1448</div>
+  <div class="navwrap">
+    <a class="brand" href="#home"><img src="assets/school-logo.jpg" alt="Bulumba High School crest"><span>BULUMBA COMMUNITY<br>HIGH SCHOOL<small>EXCELLENCE MATTERS</small></span></a>
+    <button class="menu" aria-label="Open navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰ Menu</button>
+    <nav>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#academics">Academics</a>
+      <a href="#activities">Activities</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+  <div class="eyebrow">Welcome to our school</div>
+  <h1>Building knowledge. Shaping character. Inspiring excellence.</h1>
+  <p>Bulumba Community High School is committed to providing a supportive learning environment where every learner can discover their potential and prepare to serve the community.</p>
+  <a class="btn" href="#about">Discover Our School</a><a class="btn secondary" href="#contact">Get in Touch</a>
+  <img class="about-img" src="assets/class building.jpg" alt="Students learning together">
+</div></section>
+
+<section id="about"><div class="container about-grid">
+  <div><div class="section-tag">Who we are</div><h2>A school with a vision for every learner</h2>
+  <p class="intro">Located in Bulumba, Kaliro District, Eastern Uganda, Bulumba Community High School aims to make quality education accessible while nurturing discipline, responsibility, faith, leadership and service.</p>
+  <p>We believe education goes beyond the classroom. We encourage learners to work hard, respect others, develop practical skills and contribute positively to their families and community.</p>
+  <div class="values"><div class="value">Academic excellence</div><div class="value">Discipline & integrity</div><div class="value">Service to community</div></div></div>
+  <img class="about-img" src="assets/all leraners.jpg" alt="Students learning together">
+</div></section>
+
+<section class="soft" id="academics"><div class="container">
+  <div class="section-tag">Learning at our school</div><h2>Academics & student development</h2>
+  <p class="intro">Our goal is to help learners grow academically and personally through committed teaching, guided study and a positive school culture.</p>
+  <div class="grid">
+    <article class="card"><img src="assets/innovation.jpg" alt="Classroom lesson"><div class="card-body"><h3>Teaching & learning</h3><p>Focused classroom learning, learner participation and support for academic progress.</p></div></article>
+    <article class="card"><img src="assets/activities.jpg" alt="Books and study"><div class="card-body"><h3>Reading & research</h3><p>Encouraging curiosity, independent reading, research and lifelong learning.</p></div></article>
+    <article class="card"><img src="assets/counseling.jpg" alt="Books and study"><div class="card-body"><h3>Guidance & counselling</h3><p>Guidance and counselling.</p></div></article>
+  </div>
+</div></section>
+
+<section id="activities"><div class="container"><div class="section-tag">Beyond the classroom</div><h2>Activities & community engagement</h2>
+<p class="intro">School life includes opportunities to build teamwork, talent, health and a spirit of service.</p>
+<div class="grid">
+ <article class="activity"><div class="icon">⚽</div><h3>Sports & games</h3><p>Football, netball, athletics and other games that promote teamwork, fitness and sportsmanship.</p></article>
+ <article class="activity"><div class="icon">🤝</div><h3>Community work</h3><p>Community cleaning, environmental care, outreach and activities that encourage learners to give back.</p></article>
+ <article class="activity"><div class="icon">🎭</div><h3>Music, dance & drama</h3><p>Creative performances that nurture confidence, culture, communication and talent.</p></article>
+ <article class="activity"><div class="icon">🌱</div><h3>Environment & agriculture</h3><p>Tree planting, school gardening and practical learning about protecting our environment.</p></article>
+ <article class="activity"><div class="icon">🙏</div><h3>Spiritual development</h3><p>Encouraging positive values, compassion, respect and care for one another.</p></article>
+ <article class="activity"><div class="icon">🧑‍💻</div><h3>Clubs & innovation</h3><p>Clubs and practical projects that develop creativity, digital awareness and problem-solving.</p></article>
+</div></div></section>
+
+<section class="soft" id="gallery"><div class="container">
+ <div class="section-tag">Our moments</div><h2>School photo gallery</h2><p class="intro"> photographs of classrooms, learners, staff, sports, events and community projects.</p>
+ <div class="gallery-grid" id="galleryGrid">
+  <img src="assets/class building.jpg" alt="School building example">
+  <img src="assets/director.jpg" alt="Students example">
+  <img src="assets/tree planting.jpg" alt="School activity example">
+  <img src="assets/cleaning community.jpg" alt="Students community cleaning">
+  <img src="assets/Teachers.jpg" alt="Students community cleaning">
+<img src="assets/COM.jpg" alt="Students after community cleaning">
+ </div>
+
+<section id="contact"><div class="container"><div class="section-tag">Talk to us</div><h2>Contact Bulumba Community High School</h2>
+ <div class="contact-grid">
+  <div><p class="intro">We welcome enquiries from parents, guardians, learners, education partners and members of the community.</p>
+   <p><strong>Location:</strong> Bulumba Town Council, Kaliro District, Eastern Uganda</p>
+   <p><strong>Telephone:</strong> 0783283320</p><p><strong>Email:</strong> bulumbahighschool102@gmail.com</p>
+   <p><strong>Office hours:</strong> 8:00am to 5pm Monday - Friday, 9am - 2pm Saturday</p>
+  </div>
+  <form class="contact-box" onsubmit="event.preventDefault();alert('Thank you. Connect this form to the school email or website hosting service to receive messages.');">
+   <h3>Send an enquiry</h3><label>Your name<input required placeholder="Enter your name"></label>
+   <label>Email or telephone<input required placeholder="How can we reach you?"></label>
+   <label>Message<textarea required placeholder="Write your message"></textarea></label>
+   <button class="btn" type="submit">Send message</button><p class="notice"></p>
+  </form>
+ </div>
+</div></section>
+</main>
+<footer><strong>Bulumba Community High School</strong><br>Excellence Matters · Bulumba, Kaliro District, Uganda
+<small>Website designed by: <b>GALANDI BRIAN</b></small>
+<small>Registration Number: <b>BAIT/26W/U/A1448</b></small>
+<small>© <span id="year"></span> Bulumba Community High School. All rights reserved.</small>
+</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('photoUpload').addEventListener('change',function(e){
+ const grid=document.getElementById('galleryGrid');
+ [...e.target.files].forEach(file=>{if(!file.type.startsWith('image/'))return;const img=document.createElement('img');img.alt=file.name;img.src=URL.createObjectURL(file);grid.prepend(img);});
+});
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
+</script>
+</body></html>
